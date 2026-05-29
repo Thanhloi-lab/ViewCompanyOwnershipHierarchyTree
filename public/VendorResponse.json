@@ -1,0 +1,217 @@
+{
+    "code": "200",
+    "message": "Request succeeded",
+    "result": {
+        "uboResult": "SUCCESS_UBO_FOUND",
+        "data": {
+            "layers": "5",
+            "rootNodeId": "uboNode202506041604191553542368",
+            "allUboList": [
+                {
+                    "nodeId": "uboNode202506041604481617978403",
+                    "sharePercentage": "97.09",
+                    "uboPaths": [
+                        {
+                            "no": 1,
+                            "uboShare": "96.12",
+                            "uboPath": [
+                                {
+                                    "level": "1",
+                                    "name": "NF IMPORTERS PTY LTD",
+                                    "enName": "NF IMPORTERS PTY LTD",
+                                    "nodeId": "uboNode202506041604191553542368",
+                                    "share": "100.00"
+                                },
+                                {
+                                    "level": "2",
+                                    "name": "FRASER MOTORCYCLES GROUP PTY LTD",
+                                    "enName": "FRASER MOTORCYCLES GROUP PTY LTD",
+                                    "nodeId": "uboNode202506041604190813210247",
+                                    "share": "100.00"
+                                },
+                                {
+                                    "level": "3",
+                                    "name": "W J F HOLDINGS PTY LTD",
+                                    "enName": "W J F HOLDINGS PTY LTD",
+                                    "nodeId": "uboNode202506041604331403288451",
+                                    "share": "100.00"
+                                },
+                                {
+                                    "level": "4",
+                                    "name": "ALYSON PTY LTD",
+                                    "enName": "ALYSON PTY LTD",
+                                    "nodeId": "uboNode202506041604480372457387",
+                                    "share": "97.09"
+                                },
+                                {
+                                    "level": "5",
+                                    "name": "WARREN JAMES FRASER",
+                                    "enName": "WARREN JAMES FRASER",
+                                    "nodeId": "uboNode202506041604481617978403",
+                                    "share": "99.00"
+                                }
+                            ]
+                        },
+                        {
+                            "no": 2,
+                            "uboShare": "0.97",
+                            "uboPath": [
+                                {
+                                    "level": "1",
+                                    "name": "NF IMPORTERS PTY LTD",
+                                    "enName": "NF IMPORTERS PTY LTD",
+                                    "nodeId": "uboNode202506041604191553542368",
+                                    "share": "100.00"
+                                },
+                                {
+                                    "level": "2",
+                                    "name": "FRASER MOTORCYCLES GROUP PTY LTD",
+                                    "enName": "FRASER MOTORCYCLES GROUP PTY LTD",
+                                    "nodeId": "uboNode202506041604190813210247",
+                                    "share": "100.00"
+                                },
+                                {
+                                    "level": "3",
+                                    "name": "W J F HOLDINGS PTY LTD",
+                                    "enName": "W J F HOLDINGS PTY LTD",
+                                    "nodeId": "uboNode202506041604331403288451",
+                                    "share": "100.00"
+                                },
+                                {
+                                    "level": "4",
+                                    "name": "WARREN JAMES FRASER",
+                                    "enName": "WARREN JAMES FRASER",
+                                    "nodeId": "uboNode202506041604481617978403",
+                                    "share": "0.97"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "nodeId": "uboNode202506041604481023841773",
+                    "sharePercentage": "1.94",
+                    "uboPaths": [
+                        {
+                            "no": 1,
+                            "uboShare": "0.97",
+                            "uboPath": [
+                                {
+                                    "level": "1",
+                                    "name": "NF IMPORTERS PTY LTD",
+                                    "enName": "NF IMPORTERS PTY LTD",
+                                    "nodeId": "uboNode202506041604191553542368",
+                                    "share": "100.00"
+                                },
+                                {
+                                    "level": "2",
+                                    "name": "FRASER MOTORCYCLES GROUP PTY LTD",
+                                    "enName": "FRASER MOTORCYCLES GROUP PTY LTD",
+                                    "nodeId": "uboNode202506041604190813210247",
+                                    "share": "100.00"
+                                },
+                                {
+                                    "level": "3",
+                                    "name": "W J F HOLDINGS PTY LTD",
+                                    "enName": "W J F HOLDINGS PTY LTD",
+                                    "nodeId": "uboNode202506041604331403288451",
+                                    "share": "100.00"
+                                },
+                                {
+                                    "level": "4",
+                                    "name": "ALYSON PTY LTD",
+                                    "enName": "ALYSON PTY LTD",
+                                    "nodeId": "uboNode202506041604480372457387",
+                                    "share": "97.09"
+                                },
+                                {
+                                    "level": "5",
+                                    "name": "CATHERINE YVONNE FRASER",
+                                    "enName": "CATHERINE YVONNE FRASER",
+                                    "nodeId": "uboNode202506041604481023841773",
+                                    "share": "1.00"
+                                }
+                            ]
+                        },
+                        {
+                            "no": 2,
+                            "uboShare": "0.97",
+                            "uboPath": [
+                                {
+                                    "level": "1",
+                                    "name": "NF IMPORTERS PTY LTD",
+                                    "enName": "NF IMPORTERS PTY LTD",
+                                    "nodeId": "uboNode202506041604191553542368",
+                                    "share": "100.00"
+                                },
+                                {
+                                    "level": "2",
+                                    "name": "FRASER MOTORCYCLES GROUP PTY LTD",
+                                    "enName": "FRASER MOTORCYCLES GROUP PTY LTD",
+                                    "nodeId": "uboNode202506041604190813210247",
+                                    "share": "100.00"
+                                },
+                                {
+                                    "level": "3",
+                                    "name": "W J F HOLDINGS PTY LTD",
+                                    "enName": "W J F HOLDINGS PTY LTD",
+                                    "nodeId": "uboNode202506041604331403288451",
+                                    "share": "100.00"
+                                },
+                                {
+                                    "level": "4",
+                                    "name": "CATHERINE YVONNE FRASER",
+                                    "enName": "CATHERINE YVONNE FRASER",
+                                    "nodeId": "uboNode202506041604481023841773",
+                                    "share": "0.97"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "nodeId": "uboNode202506041604481771962595",
+                    "sharePercentage": "0.97",
+                    "uboPaths": [
+                        {
+                            "no": 1,
+                            "uboShare": "0.97",
+                            "uboPath": [
+                                {
+                                    "level": "1",
+                                    "name": "NF IMPORTERS PTY LTD",
+                                    "enName": "NF IMPORTERS PTY LTD",
+                                    "nodeId": "uboNode202506041604191553542368",
+                                    "share": "100.00"
+                                },
+                                {
+                                    "level": "2",
+                                    "name": "FRASER MOTORCYCLES GROUP PTY LTD",
+                                    "enName": "FRASER MOTORCYCLES GROUP PTY LTD",
+                                    "nodeId": "uboNode202506041604190813210247",
+                                    "share": "100.00"
+                                },
+                                {
+                                    "level": "3",
+                                    "name": "W J F HOLDINGS PTY LTD",
+                                    "enName": "W J F HOLDINGS PTY LTD",
+                                    "nodeId": "uboNode202506041604331403288451",
+                                    "share": "100.00"
+                                },
+                                {
+                                    "level": "4",
+                                    "name": "ALISON FRASER",
+                                    "enName": "ALISON FRASER",
+                                    "nodeId": "uboNode202506041604481771962595",
+                                    "share": "0.97"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "lastUpdated": "2025-06-04 16:05:04",
+    "orderNo": "ubo202506041604090652221751"
+}

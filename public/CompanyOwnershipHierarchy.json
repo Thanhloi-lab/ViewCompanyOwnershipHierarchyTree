@@ -1,0 +1,108 @@
+{
+    "Ownerships": [
+        {
+            "UniqueId": "1",
+            "FullName": "City Developments Limited",
+            "BeneficiaryType": "Root Business",
+            "OriginalBeneficiaryType": "Root Business",
+            "BusinessEntityType": "Business",
+            "FullAddress": [
+                "9 Raffles Place, #12-01 Republic Plaza, Singapore 048619"
+            ],
+            "CountryCode": "SG",
+            "ControlOwnershipType": "Global real estate operating company engaged in property development, investment, and hotel management.",
+            "DegreeOfSeparation": 0,
+            "DirectOwnershipPercentage": 100.0,
+            "OwnershipNotes": "+65 6877 8228, enquiries@cdl.com.sg, https://www.cdl.com.sg, pestel-analysis.com, sgx.com, gulfnews.com, matrixbcg.com, sgx.com, moomoo.com, recordowl.com, theedgesingapore.com",
+            "Status": "Other / Unclassified"
+        },
+        {
+            "UniqueId": "2",
+            "FullName": "Hong Leong Investment Holdings Pte. Ltd.",
+            "BeneficiaryType": "Other / Unclassified",
+            "OriginalBeneficiaryType": "Other / Unclassified",
+            "BusinessEntityType": "Business",
+            "FullAddress": [
+                "16 Raffles Quay, #26-00 Hong Leong Building, Singapore 048581"
+            ],
+            "CountryCode": "SG",
+            "LegalForm": "Other / Unclassified",
+            "ControlOwnershipType": "Private investment holding company for the Hong Leong Group.",
+            "DegreeOfSeparation": 1,
+            "DirectOwnershipPercentage": 54.0,
+            "Status": "Other / Unclassified"
+        },
+        {
+            "UniqueId": "3",
+            "FullName": "Davos Investment Holdings Private Limited",
+            "BeneficiaryType": "Other / Unclassified",
+            "OriginalBeneficiaryType": "Other / Unclassified",
+            "BusinessEntityType": "Business",
+            "LegalForm": "Other / Unclassified",
+            "DegreeOfSeparation": 2,
+            "DirectOwnershipPercentage": 34.0,
+            "Status": "Other / Unclassified"
+        },
+        {
+            "UniqueId": "4",
+            "FullName": "Quek Leng Chan",
+            "BeneficiaryType": "Other / Unclassified",
+            "OriginalBeneficiaryType": "Other / Unclassified",
+            "BusinessEntityType": "Individual",
+            "CountryCode": "MY",
+            "Nationality": "Malaysian",
+            "DateOfBirth": "1941-08-12",
+            "LegalForm": "Other / Unclassified",
+            "ControlOwnershipType": "Co-founder of Hong Leong Group and head of the Malaysian branch.",
+            "DegreeOfSeparation": 3,
+            "DirectOwnershipPercentage": 100.0,
+            "Status": "Other / Unclassified"
+        },
+        {
+            "UniqueId": "5",
+            "FullName": "Kwek Holdings Pte Ltd",
+            "BeneficiaryType": "Other / Unclassified",
+            "OriginalBeneficiaryType": "Other / Unclassified",
+            "BusinessEntityType": "Business",
+            "CountryCode": "SG",
+            "LegalForm": "Other / Unclassified",
+            "DegreeOfSeparation": 2,
+            "DirectOwnershipPercentage": 29.0,
+            "Status": "Other / Unclassified"
+        }
+    ],
+    "Relationships": [
+        {
+            "ParentUniqueId": "1",
+            "TargetUniqueId": "2",
+            "Type": "Extended Connection",
+            "SharePercentage": 54.0
+        },
+        {
+            "ParentUniqueId": "2",
+            "TargetUniqueId": "3",
+            "Type": "Extended Connection",
+            "SharePercentage": 34.0
+        },
+        {
+            "ParentUniqueId": "3",
+            "TargetUniqueId": "4",
+            "Type": "Extended Connection",
+            "SharePercentage": 100.0
+        },
+        {
+            "ParentUniqueId": "2",
+            "TargetUniqueId": "5",
+            "Type": "Extended Connection",
+            "SharePercentage": 29.0
+        }
+    ],
+    "OwnershipSummary": {
+        "TotalOwnershipCount": 2,
+        "MaximumDegreeOfSeparation": 3,
+        "TotalAllocatedOwnershipPercentage": 129.0,
+        "OrganizationsCount": 1,
+        "IndividualsCount": 1,
+        "UnknownsCount": 0
+    }
+}
